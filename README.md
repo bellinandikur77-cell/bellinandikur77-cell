@@ -1,92 +1,88 @@
-# P. B. Belleppa | Electronics & Communication Engineer
+<!-- Profile README · artwork lives in ./assets -->
 
-**Embedded Systems | VLSI | Digital Design | Hardware Engineering**
+<div align="center">
+  <img src="./assets/hero.svg" width="100%" alt="P. B. Belleppa — ECE engineer, silicon to software"/>
 
-I'm an Electronics and Communication Engineering student at Bangalore Technological Institute, affiliated with VTU, Bengaluru, India.
+  <br/><br/>
 
-I'm passionate about building practical hardware solutions, exploring digital electronics, embedded systems and semiconductor technologies.
+  <a href="mailto:bellinandikur77@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-SAY_HI-FFB020?style=flat-square&logo=gmail&logoColor=0b0d10&labelColor=0b0d10" alt="Email"/>
+  </a>
+  <a href="https://github.com/bellinandikur77-cell">
+    <img src="https://img.shields.io/badge/GITHUB-FOLLOW-f4f1e8?style=flat-square&logo=github&logoColor=0b0d10&labelColor=0b0d10" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/bellandinakur">
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-FFB020?style=flat-square&logo=linkedin&logoColor=0b0d10&labelColor=0b0d10" alt="LinkedIn"/>
+  </a>
+</div>
 
-Currently exploring VLSI design, digital logic, hardware testing and embedded engineering while developing practical engineering projects.
+<br/>
 
----
+## About me
 
-## Technical Skills
+I'm an Electronics & Communication Engineering student at **Bangalore Technological Institute**, affiliated with **VTU**, Bengaluru.
 
-**Programming**
-- C
-- C++
-- Python
+I work where hardware meets software — exploring **digital logic, embedded systems, firmware and VLSI**. I enjoy turning engineering concepts into practical hardware projects and learning how reliable systems are designed and tested.
 
-**Hardware & Embedded**
-- Arduino
-- 8051 Microcontroller
-- Embedded Systems
-- Sensor Integration
-- Hardware Prototyping
+Currently pursuing my B.E. and looking for opportunities to gain hands-on experience in embedded systems, digital design and semiconductor engineering.
 
-**VLSI & Digital Design**
-- Verilog HDL
-- Digital Logic Design
-- FPGA
-- VLSI Fundamentals
-- Xilinx Tools
-- Cadence
+<div align="center">
+  <img src="./assets/boot.svg" width="100%" alt="Boot sequence: C, C++, Python, digital logic, VLSI and embedded systems loaded"/>
+</div>
 
-**Engineering Tools**
-- MATLAB
-- Multisim
-- LabVIEW
-- Keil
-- Git & GitHub
+## Featured projects
 
----
+### Logic Guard — Built-In Self-Test (BIST)
+`VLSI` · `BIST` · `DYNAMIC LOGIC` · <badge>IN PROGRESS</badge>
 
-## Featured Projects
+Developing a self-testing logic design that explores how hardware can detect internal faults.
 
-### 1. Logic Guard – Built-In Self-Test (BIST)
-`VLSI` `DIGITAL LOGIC` `BIST`
-
-- Developing a self-testing logic design for fault detection.
 - Exploring Built-In Self-Test techniques in dynamic logic.
-- Working on improving hardware reliability through internal testing.
-- Major academic project currently in progress.
+- Designing and analyzing logic for fault detection.
+- Working with a project team on hardware reliability.
 
-### 2. 360° Dual Sensor Radar System
-`ARDUINO` `ULTRASONIC SENSORS` `SERVO MOTORS`
+### 360° Dual-Sensor Radar
+`ARDUINO` · `ULTRASONIC SENSORS` · `SERVO MOTORS` · <badge color="success">PUBLISHED RESEARCH</badge>
 
-- Developed a 360-degree scanning radar concept using Arduino.
-- Integrated two ultrasonic sensors with rotating servo mechanisms.
-- Collected distance measurements for real-time monitoring.
-- Research work on dual-sensor aerial security.
+A rotating dual-ultrasonic-sensor system for 360-degree distance scanning and aerial security research.
 
----
+- Integrated two ultrasonic sensors with servo-based scanning.
+- Streamed distance measurements to a computer interface.
+- Research work published on dual-sensor aerial security.
+
+## Technical skills
+
+| Area | Technologies |
+|---|---|
+| Programming | C, C++, Python |
+| Embedded & Microcontrollers | Arduino, 8051, Embedded Systems |
+| Digital Design & VLSI | Verilog HDL, Digital Logic, FPGA, VLSI |
+| Engineering Tools | MATLAB, Multisim, LabVIEW, Keil, Xilinx, Cadence |
+| Development | Git, GitHub |
 
 ## Education
 
-**Bachelor of Engineering – Electronics & Communication Engineering**
-
+**Bachelor of Engineering — Electronics & Communication Engineering**  
 Bangalore Technological Institute, Bengaluru  
 Visvesvaraya Technological University (VTU)  
-Expected Graduation: July 2027
+Expected graduation: **July 2027**
 
----
+## Areas of interest
 
-## Areas of Interest
+- Semiconductor technology and VLSI design
+- RTL and digital logic design
+- Embedded systems and firmware
+- FPGA development
+- Hardware testing and verification
 
-- Semiconductor Technology
-- VLSI Design
-- Embedded Systems
-- RTL Design
-- Digital Electronics
-- FPGA Development
-- Hardware Testing
+## Let's connect
 
----
+- **Email:** [bellinandikur77@gmail.com](mailto:bellinandikur77@gmail.com)
+- **LinkedIn:** [linkedin.com/in/bellandinakur](https://www.linkedin.com/in/bellandinakur)
+- **GitHub:** [github.com/bellinandikur77-cell](https://github.com/bellinandikur77-cell)
 
-## Connect With Me
+<div align="center">
 
-- GitHub: https://github.com/bellinandikur77-cell
-- LinkedIn: https://www.linkedin.com/in/bellinandikur
-- Email: bellinandikur77@gmail.com
+**Build. Test. Learn. Repeat.**
 
-**Always learning, building and exploring the world of hardware engineering.**
+</div>
