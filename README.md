@@ -33,7 +33,7 @@ Currently pursuing my B.E. and looking for opportunities to gain hands-on experi
 ## Featured projects
 
 ### Logic Guard — Built-In Self-Test (BIST)
-`VLSI` · `BIST` · `DYNAMIC LOGIC` · <badge>IN PROGRESS</badge>
+`VLSI` · `BIST` · `DYNAMIC LOGIC` · ![In progress](https://img.shields.io/badge/STATUS-IN_PROGRESS-FFB020?style=flat-square)
 
 Developing a self-testing logic design that explores how hardware can detect internal faults.
 
@@ -42,7 +42,7 @@ Developing a self-testing logic design that explores how hardware can detect int
 - Working with a project team on hardware reliability.
 
 ### 360° Dual-Sensor Radar
-`ARDUINO` · `ULTRASONIC SENSORS` · `SERVO MOTORS` · <badge color="success">PUBLISHED RESEARCH</badge>
+`ARDUINO` · `ULTRASONIC SENSORS` · `SERVO MOTORS` · ![Published research](https://img.shields.io/badge/RESEARCH-PUBLISHED-2EA44F?style=flat-square)
 
 A rotating dual-ultrasonic-sensor system for 360-degree distance scanning and aerial security research.
 
